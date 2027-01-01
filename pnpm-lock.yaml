@@ -221,8 +221,8 @@ importers:
         specifier: ^0.13.2
         version: 0.13.2(inngest@4.26.2(@opentelemetry/core@2.11.0(@opentelemetry/api@1.9.1))(express@5.2.1(supports-color@7.2.0))(hono@4.13.13)(next@16.4.5(@babel/core@7.29.7(supports-color@7.2.0))(@opentelemetry/api@1.9.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@6.0.3)(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)
       '@react-symbols/icons':
-        specifier: ^1.4.1
-        version: 1.4.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^1.4.2
+        version: 1.4.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@replit/codemirror-indentation-markers':
         specifier: ^6.5.3
         version: 6.5.3(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.43.15)
@@ -2040,8 +2040,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@react-symbols/icons@1.4.1':
-    resolution: {integrity: sha512-LJ9eiCJOoWrT4sjsamUBoSjbRkEeo6CYxqbEuicYib/cwwbN0ndTTGFx4at9D9CwEVdFxW/ZZfNrIdzjA4scIg==}
+  '@react-symbols/icons@1.4.2':
+    resolution: {integrity: sha512-ZpRtDDGP7/vM520YVxRNikes05k7PcdTYQfmd4fqzNnWPExduhXIRVnYNbkkYHc49CUii3oWdjTplaJFn1EiCQ==}
     peerDependencies:
       react: '>= 16.8'
       react-dom: '>= 16.8'
@@ -7678,7 +7678,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.0
 
-  '@react-symbols/icons@1.4.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@react-symbols/icons@1.4.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
